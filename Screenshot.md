@@ -19,6 +19,6 @@
 ### Admin Article Manager
 ![](https://i.imgur.com/C7iveMS.png)
 ### Admin Security Config
-![](https://i.imgur.com/IQLjzmp.png)
+![](https://i.imgur.com/n3cegyc.png)
 ### Mobile Overview<br />
 ![](https://i.imgur.com/QBUmBBu.png)
